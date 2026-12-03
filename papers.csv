@@ -487,8 +487,11 @@ timestamp,task,done,
 2026/12/01 0:07:15,https://huggingface.co/papers/2611.35735,false,OK added 2026-12-01 03:02
 2026/12/01 0:08:30,https://huggingface.co/papers/2611.33560,false,OK added 2026-12-01 03:02
 2026/12/01 0:09:06,https://huggingface.co/papers/2611.36048,false,OK added 2026-12-01 03:02
-2026/12/01 23:21:23,https://huggingface.co/papers/2611.36464,TRUE,
-2026/12/01 23:22:33,https://huggingface.co/papers/2611.39655,TRUE,
-2026/12/01 23:23:09,https://huggingface.co/papers/2611.38268,TRUE,
-2026/12/01 23:23:36,https://huggingface.co/papers/2611.31098,TRUE,
-2026/12/01 23:24:19,https://huggingface.co/papers/2611.40952,TRUE,
+2026/12/01 23:21:23,https://huggingface.co/papers/2611.36464,false,OK added 2026-12-02 03:02
+2026/12/01 23:22:33,https://huggingface.co/papers/2611.39655,false,OK added 2026-12-02 03:02
+2026/12/01 23:23:09,https://huggingface.co/papers/2611.38268,false,OK added 2026-12-02 03:02
+2026/12/01 23:23:36,https://huggingface.co/papers/2611.31098,false,OK added 2026-12-02 03:02
+2026/12/01 23:24:19,https://huggingface.co/papers/2611.40952,false,OK added 2026-12-02 03:02
+2026/12/02 23:19:46,https://huggingface.co/papers/2612.02439,TRUE,
+2026/12/02 23:20:27,https://huggingface.co/papers/2612.01696,TRUE,
+2026/12/02 23:21:16,https://huggingface.co/papers/2612.01656,TRUE,
