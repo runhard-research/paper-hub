@@ -508,5 +508,5 @@ timestamp,task,done,
 2026/12/04 23:52:36,https://huggingface.co/papers/2612.02329,false,OK added 2026-12-05 03:02
 2026/12/07 23:16:52,https://huggingface.co/papers/2611.38824,false,OK added 2026-12-08 03:02
 2026/12/07 23:17:05,https://huggingface.co/papers/2611.40739,false,OK added 2026-12-08 03:02
-2026/12/08 22:47:52,https://huggingface.co/papers/2612.07983,TRUE,
-2026/12/08 22:48:50,https://huggingface.co/papers/2612.11034,TRUE,
+2026/12/08 22:47:52,https://huggingface.co/papers/2612.07983,false,OK added 2026-12-09 03:02
+2026/12/08 22:48:50,https://huggingface.co/papers/2612.11034,false,OK added 2026-12-09 03:02
