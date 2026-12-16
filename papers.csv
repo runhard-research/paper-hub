@@ -522,7 +522,7 @@ timestamp,task,done,
 2026/12/10 23:19:23,https://huggingface.co/papers/2612.14271,false,OK added 2026-12-11 03:03
 2026/12/11 22:09:43,https://huggingface.co/papers/2612.14489,false,OK added 2026-12-12 03:02
 2026/12/15 0:28:08,https://huggingface.co/papers/2612.18043,false,OK added 2026-12-15 03:02
-2026/12/16 7:16:25,https://huggingface.co/papers/2612.18501,TRUE,
-2026/12/16 7:19:08,https://huggingface.co/papers/2612.17324,TRUE,
-2026/12/16 7:22:27,https://huggingface.co/papers/2612.20156,TRUE,
-2026/12/16 7:25:55,https://huggingface.co/papers/2612.22772,TRUE,
+2026/12/16 7:16:25,https://huggingface.co/papers/2612.18501,false,OK added 2026-12-16 03:02
+2026/12/16 7:19:08,https://huggingface.co/papers/2612.17324,false,OK added 2026-12-16 03:02
+2026/12/16 7:22:27,https://huggingface.co/papers/2612.20156,false,OK added 2026-12-16 03:02
+2026/12/16 7:25:55,https://huggingface.co/papers/2612.22772,false,OK added 2026-12-16 03:02
